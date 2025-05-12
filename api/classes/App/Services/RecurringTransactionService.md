@@ -334,4 +334,4 @@ public hasEnded(\App\Models\RecurringTransaction $recurringTransaction): bool
 
 
 ***
-> Automatically generated on 2025-05-11
+> Automatically generated on 2025-05-12

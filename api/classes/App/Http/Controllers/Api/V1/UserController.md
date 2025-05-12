@@ -178,4 +178,4 @@ public destroy(\App\Models\User $user): \Illuminate\Http\JsonResponse
 
 
 ***
-> Automatically generated on 2025-05-11
+> Automatically generated on 2025-05-12

@@ -253,4 +253,4 @@ public forceDelete(\App\Models\User $user, \App\Models\RecurringTransaction $rec
 
 
 ***
-> Automatically generated on 2025-05-12
+> Automatically generated on 2025-05-14

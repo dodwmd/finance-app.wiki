@@ -337,4 +337,4 @@ public getCurrentBudgets(int $userId): \Illuminate\Support\Collection
 
 
 ***
-> Automatically generated on 2025-05-12
+> Automatically generated on 2025-05-14

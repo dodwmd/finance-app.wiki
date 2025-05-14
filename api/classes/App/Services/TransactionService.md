@@ -307,4 +307,4 @@ public getCategoriesByType(int $userId, ?string $type = null): \Illuminate\Datab
 
 
 ***
-> Automatically generated on 2025-05-12
+> Automatically generated on 2025-05-14

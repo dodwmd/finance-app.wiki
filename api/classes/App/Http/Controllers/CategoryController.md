@@ -363,4 +363,4 @@ public getByType(\Illuminate\Http\Request $request, ?string $type = null): \Illu
 
 
 ***
-> Automatically generated on 2025-05-12
+> Automatically generated on 2025-05-14

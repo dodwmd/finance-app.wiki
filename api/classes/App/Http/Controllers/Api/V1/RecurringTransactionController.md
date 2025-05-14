@@ -269,4 +269,4 @@ public due(\Illuminate\Http\Request $request): \Illuminate\Http\JsonResponse
 
 
 ***
-> Automatically generated on 2025-05-12
+> Automatically generated on 2025-05-14

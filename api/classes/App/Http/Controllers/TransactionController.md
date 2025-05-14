@@ -303,4 +303,4 @@ public destroy(\App\Models\Transaction $transaction): \Illuminate\Http\RedirectR
 
 
 ***
-> Automatically generated on 2025-05-12
+> Automatically generated on 2025-05-14

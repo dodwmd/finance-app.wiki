@@ -51,4 +51,4 @@ public __invoke(\Illuminate\Http\Request $request): \Illuminate\Http\RedirectRes
 
 
 ***
-> Automatically generated on 2025-05-12
+> Automatically generated on 2025-05-14

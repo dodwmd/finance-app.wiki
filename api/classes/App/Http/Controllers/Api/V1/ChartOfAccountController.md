@@ -178,4 +178,4 @@ public destroy(\App\Models\ChartOfAccount $chartOfAccount): \Illuminate\Http\Jso
 
 
 ***
-> Automatically generated on 2025-05-12
+> Automatically generated on 2025-05-14

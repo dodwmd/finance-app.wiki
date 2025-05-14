@@ -238,4 +238,4 @@ public destroy(\App\Models\ChartOfAccount $chartOfAccount): \Illuminate\Http\Red
 
 
 ***
-> Automatically generated on 2025-05-12
+> Automatically generated on 2025-05-14

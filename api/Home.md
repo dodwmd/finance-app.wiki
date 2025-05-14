@@ -287,4 +287,4 @@ This is an automatically generated documentation for **Vibe Finance Documentatio
 
 
 ***
-> Automatically generated on 2025-05-12
+> Automatically generated on 2025-05-14

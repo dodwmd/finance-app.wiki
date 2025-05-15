@@ -247,4 +247,4 @@ public find(int|string $id, array $columns = [&#039;*&#039;]): ?\App\Models\Recu
 
 
 ***
-> Automatically generated on 2025-05-14
+> Automatically generated on 2025-05-15

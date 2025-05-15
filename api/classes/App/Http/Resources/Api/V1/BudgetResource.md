@@ -51,4 +51,4 @@ public toArray(\Illuminate\Http\Request $request): array&lt;string,mixed&gt;
 
 
 ***
-> Automatically generated on 2025-05-14
+> Automatically generated on 2025-05-15

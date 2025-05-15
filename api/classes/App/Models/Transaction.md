@@ -134,6 +134,33 @@ public bankAccount(): \Illuminate\Database\Eloquent\Relations\BelongsTo
 ***
 
 
+### matchedStagedTransaction
+
+Get the staged transaction that this transaction was matched by (if any).
+
+```php
+public matchedStagedTransaction(): \Illuminate\Database\Eloquent\Relations\HasOne
+```
+
+
+
+
+
+
+
+
+
+**Return Value:**
+* **Type:** \Illuminate\Database\Eloquent\Relations\HasOne* **Description:** None.
+
+
+
+
+
 
 ***
-> Automatically generated on 2025-05-14
+
+
+
+***
+> Automatically generated on 2025-05-15

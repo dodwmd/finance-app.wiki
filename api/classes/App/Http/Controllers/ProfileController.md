@@ -117,4 +117,4 @@ public destroy(\Illuminate\Http\Request $request): \Illuminate\Http\RedirectResp
 
 
 ***
-> Automatically generated on 2025-05-14
+> Automatically generated on 2025-05-15

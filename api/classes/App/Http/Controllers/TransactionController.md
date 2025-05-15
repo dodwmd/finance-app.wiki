@@ -301,6 +301,40 @@ public destroy(\App\Models\Transaction $transaction): \Illuminate\Http\RedirectR
 ***
 
 
+### search
+
+Search for transactions within a specific bank account.
+
+```php
+public search(\Illuminate\Http\Request $request, \App\Models\BankAccount $bankAccount): \Illuminate\Http\JsonResponse
+```
+
+Used for manual matching of staged transactions.
+
+
+
+
+
+
+**Parameters:**
+
+| Parameter | Type | Default | Description |
+|-----------|------|---------|-------------|
+| `$request` | **\Illuminate\Http\Request** | `N/A` | None. |
+| `$bankAccount` | **\App\Models\BankAccount** | `N/A` | None. |
+
+
+**Return Value:**
+* **Type:** \Illuminate\Http\JsonResponse* **Description:** None.
+
+
+
+
+
 
 ***
-> Automatically generated on 2025-05-14
+
+
+
+***
+> Automatically generated on 2025-05-15

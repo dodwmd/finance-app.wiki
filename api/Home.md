@@ -62,6 +62,7 @@ This is an automatically generated documentation for **Vibe Finance Documentatio
 |-------|-------------|
 | [`AnalyticsController`](./classes/App/Http/Controllers/AnalyticsController.md) | |
 | [`BankAccountController`](./classes/App/Http/Controllers/BankAccountController.md) | |
+| [`BankStatementImportController`](./classes/App/Http/Controllers/BankStatementImportController.md) | |
 | [`BudgetController`](./classes/App/Http/Controllers/BudgetController.md) | |
 | [`CategoryController`](./classes/App/Http/Controllers/CategoryController.md) | |
 | [`ChartOfAccountController`](./classes/App/Http/Controllers/ChartOfAccountController.md) | |
@@ -287,4 +288,4 @@ This is an automatically generated documentation for **Vibe Finance Documentatio
 
 
 ***
-> Automatically generated on 2025-05-14
+> Automatically generated on 2025-05-15

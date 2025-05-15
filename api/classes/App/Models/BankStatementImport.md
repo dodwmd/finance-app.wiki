@@ -19,11 +19,11 @@
 The attributes that are mass assignable.
 
 ```php
-protected array&lt;int,string&gt; $fillable = [&#039;user_id&#039;, &#039;bank_account_id&#039;, &#039;original_file_path&#039;, &#039;file_hash&#039;, &#039;status&#039;, &#039;original_headers&#039;, &#039;column_mapping&#039;, &#039;total_row_count&#039;, &#039;processed_row_count&#039;]```
+protected array&lt;int,string&gt; $fillable = [&#039;user_id&#039;, &#039;bank_account_id&#039;, &#039;original_file_path&#039;, &#039;original_filename&#039;, &#039;file_hash&#039;, &#039;status&#039;, &#039;original_headers&#039;, &#039;column_mapping&#039;, &#039;total_row_count&#039;, &#039;processed_row_count&#039;]```
 
 
 
-* Default value: `[&#039;user_id&#039;, &#039;bank_account_id&#039;, &#039;original_file_path&#039;, &#039;file_hash&#039;, &#039;status&#039;, &#039;original_headers&#039;, &#039;column_mapping&#039;, &#039;total_row_count&#039;, &#039;processed_row_count&#039;]`
+* Default value: `[&#039;user_id&#039;, &#039;bank_account_id&#039;, &#039;original_file_path&#039;, &#039;original_filename&#039;, &#039;file_hash&#039;, &#039;status&#039;, &#039;original_headers&#039;, &#039;column_mapping&#039;, &#039;total_row_count&#039;, &#039;processed_row_count&#039;]`
 
 
 
@@ -163,4 +163,4 @@ public stagedTransactions(): \Illuminate\Database\Eloquent\Relations\HasMany
 
 
 ***
-> Automatically generated on 2025-05-14
+> Automatically generated on 2025-05-15

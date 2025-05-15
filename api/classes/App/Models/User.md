@@ -244,4 +244,4 @@ public bankAccounts(): \Illuminate\Database\Eloquent\Relations\HasMany
 
 
 ***
-> Automatically generated on 2025-05-14
+> Automatically generated on 2025-05-15

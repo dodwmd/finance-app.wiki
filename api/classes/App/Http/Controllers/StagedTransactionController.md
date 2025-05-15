@@ -118,6 +118,74 @@ public ignore(\Illuminate\Http\Request $request, \App\Models\StagedTransaction $
 ***
 
 
+### unmatch
+
+Mark a potential duplicate staged transaction as not a duplicate.
+
+```php
+public unmatch(\Illuminate\Http\Request $request, \App\Models\StagedTransaction $stagedTransaction): \Illuminate\Http\RedirectResponse
+```
+
+
+
+
+
+
+
+
+**Parameters:**
+
+| Parameter | Type | Default | Description |
+|-----------|------|---------|-------------|
+| `$request` | **\Illuminate\Http\Request** | `N/A` | None. |
+| `$stagedTransaction` | **\App\Models\StagedTransaction** | `N/A` | None. |
+
+
+**Return Value:**
+* **Type:** \Illuminate\Http\RedirectResponse* **Description:** None.
+
+
+
+
+
 
 ***
-> Automatically generated on 2025-05-14
+
+
+### manualMatch
+
+Manually match a staged transaction to an existing transaction.
+
+```php
+public manualMatch(\App\Models\StagedTransaction $stagedTransaction, \App\Models\Transaction $transaction): \Illuminate\Http\JsonResponse
+```
+
+
+
+
+
+
+
+
+**Parameters:**
+
+| Parameter | Type | Default | Description |
+|-----------|------|---------|-------------|
+| `$stagedTransaction` | **\App\Models\StagedTransaction** | `N/A` | None. |
+| `$transaction` | **\App\Models\Transaction** | `N/A` | None. |
+
+
+**Return Value:**
+* **Type:** \Illuminate\Http\JsonResponse* **Description:** None.
+
+
+
+
+
+
+***
+
+
+
+***
+> Automatically generated on 2025-05-15
